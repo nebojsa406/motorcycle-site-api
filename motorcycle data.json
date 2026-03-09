@@ -1,0 +1,189 @@
+{
+  "motorcycles": [
+    {
+      "id": 1,
+      "brand": "Yamaha",
+      "model": "YZF-R125",
+      "type": "sport",
+      "cc": 125,
+      "price": 5200,
+      "description": "Lightweight entry-level supersport with aggressive styling, excellent handling, and a high-revving 125cc engine designed for beginner sport riders."
+    },
+    {
+      "id": 2,
+      "brand": "Yamaha",
+      "model": "YZF-R3",
+      "type": "sport",
+      "cc": 300,
+      "price": 6400,
+      "description": "A popular lightweight sport bike featuring a 321cc twin-cylinder engine, great for city riding and beginner track use."
+    },
+    {
+      "id": 3,
+      "brand": "Yamaha",
+      "model": "YZF-R1",
+      "type": "sport",
+      "cc": 1000,
+      "price": 19500,
+      "description": "Flagship supersport motorcycle with MotoGP-inspired technology, crossplane engine, advanced electronics, and extreme track performance."
+    },
+
+    {
+      "id": 4,
+      "brand": "Kawasaki",
+      "model": "Ninja 125",
+      "type": "sport",
+      "cc": 125,
+      "price": 5100,
+      "description": "Entry-level Ninja with sporty design, lightweight frame, and efficient 125cc engine perfect for new riders."
+    },
+    {
+      "id": 5,
+      "brand": "Kawasaki",
+      "model": "Ninja 400",
+      "type": "sport",
+      "cc": 300,
+      "price": 6700,
+      "description": "One of the most popular beginner sport bikes with strong parallel twin power, lightweight chassis, and great everyday usability."
+    },
+    {
+      "id": 6,
+      "brand": "Kawasaki",
+      "model": "Ninja ZX-10R",
+      "type": "sport",
+      "cc": 1000,
+      "price": 21000,
+      "description": "World Superbike championship-derived superbike with extreme power, aerodynamic bodywork, and advanced rider electronics."
+    },
+
+    {
+      "id": 7,
+      "brand": "BMW",
+      "model": "G310R",
+      "type": "sport",
+      "cc": 300,
+      "price": 6200,
+      "description": "Compact BMW roadster offering agile handling, modern styling, and a smooth single-cylinder engine ideal for city riders."
+    },
+    {
+      "id": 8,
+      "brand": "BMW",
+      "model": "S1000RR",
+      "type": "sport",
+      "cc": 1000,
+      "price": 22000,
+      "description": "BMW's high-performance superbike with cutting-edge electronics, powerful inline-four engine, and track-focused engineering."
+    },
+
+    {
+      "id": 9,
+      "brand": "Yamaha",
+      "model": "XTZ125",
+      "type": "adventure",
+      "cc": 125,
+      "price": 3900,
+      "description": "Lightweight dual-sport bike built for beginners who want a reliable machine for both city commuting and light off-road exploration."
+    },
+    {
+      "id": 10,
+      "brand": "Yamaha",
+      "model": "Tenere 700",
+      "type": "adventure",
+      "cc": 300,
+      "price": 11200,
+      "description": "Highly capable adventure bike known for reliability, off-road performance, and long-distance touring capability."
+    },
+    {
+      "id": 11,
+      "brand": "BMW",
+      "model": "G310GS",
+      "type": "adventure",
+      "cc": 300,
+      "price": 6900,
+      "description": "Entry-level adventure bike from BMW with comfortable ergonomics, long suspension travel, and excellent versatility."
+    },
+    {
+      "id": 12,
+      "brand": "BMW",
+      "model": "R1250GS",
+      "type": "adventure",
+      "cc": 1000,
+      "price": 23000,
+      "description": "One of the most famous adventure motorcycles in the world, built for long-distance touring and rugged off-road capability."
+    },
+    {
+      "id": 13,
+      "brand": "Kawasaki",
+      "model": "Versys-X 300",
+      "type": "adventure",
+      "cc": 300,
+      "price": 7200,
+      "description": "Lightweight adventure touring motorcycle powered by a Ninja-derived engine and designed for comfortable long rides."
+    },
+    {
+      "id": 14,
+      "brand": "Kawasaki",
+      "model": "Versys 1000",
+      "type": "adventure",
+      "cc": 1000,
+      "price": 17500,
+      "description": "Powerful sport-adventure bike combining touring comfort with strong inline-four performance."
+    },
+
+    {
+      "id": 15,
+      "brand": "Yamaha",
+      "model": "WR125X",
+      "type": "dirt/supermoto",
+      "cc": 125,
+      "price": 4800,
+      "description": "Supermoto-style lightweight bike designed for urban fun with excellent maneuverability and aggressive styling."
+    },
+    {
+      "id": 16,
+      "brand": "Yamaha",
+      "model": "WR250F",
+      "type": "dirt/supermoto",
+      "cc": 300,
+      "price": 8900,
+      "description": "High-performance enduro motorcycle built for serious off-road riders with race-proven technology."
+    },
+    {
+      "id": 17,
+      "brand": "Yamaha",
+      "model": "YZ450F",
+      "type": "dirt/supermoto",
+      "cc": 1000,
+      "price": 9800,
+      "description": "Professional-level motocross machine delivering powerful acceleration, advanced suspension, and lightweight construction."
+    },
+
+    {
+      "id": 18,
+      "brand": "Kawasaki",
+      "model": "KLX125",
+      "type": "dirt/supermoto",
+      "cc": 125,
+      "price": 3500,
+      "description": "Entry-level trail bike offering easy handling, reliability, and fun off-road performance for beginners."
+    },
+    {
+      "id": 19,
+      "brand": "Kawasaki",
+      "model": "KLX300SM",
+      "type": "dirt/supermoto",
+      "cc": 300,
+      "price": 6200,
+      "description": "Supermoto motorcycle built for aggressive city riding with lightweight chassis and responsive engine."
+    },
+    {
+      "id": 20,
+      "brand": "Kawasaki",
+      "model": "KX450",
+      "type": "dirt/supermoto",
+      "cc": 1000,
+      "price": 9600,
+      "description": "Race-ready motocross machine delivering strong power, lightweight design, and championship-winning performance."
+    }
+  ]
+}
